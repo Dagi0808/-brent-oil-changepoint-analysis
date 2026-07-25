@@ -1,0 +1,133 @@
+.price-chart-container {
+    width: 100%;
+}
+
+.chart-header {
+    margin-bottom: 16px;
+}
+
+.chart-header h2 {
+    font-size: 1.15rem;
+    color: #ccd6f6;
+    font-weight: 600;
+}
+
+.chart-header p {
+    font-size: 0.8rem;
+    color: #495670;
+    margin-top: 2px;
+}
+
+.category-filters {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.filter-label {
+    font-size: 0.8rem;
+    color: #8892b0;
+}
+
+.cat-btn {
+    background: transparent;
+    border: 1px solid #2a2a4a;
+    border-radius: 16px;
+    color: #8892b0;
+    padding: 3px 10px;
+    font-size: 0.75rem;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.2s;
+}
+
+.cat-btn:hover {
+    border-color: #4facfe55;
+    color: #ccd6f6;
+}
+
+.cat-btn.active {
+    background: #4facfe22;
+    border-color: #4facfe;
+    color: #4facfe;
+}
+
+.custom-tooltip {
+    background: #1a1a2e;
+    border: 1px solid #2a2a4a;
+    border-radius: 8px;
+    padding: 10px 14px;
+}
+
+.tooltip-date {
+    font-size: 0.78rem;
+    color: #8892b0;
+    margin-bottom: 4px;
+}
+
+.tooltip-price {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #4facfe;
+}
+
+.tooltip-price span {
+    font-size: 0.75rem;
+    color: #8892b0;
+    font-weight: 400;
+    margin-left: 4px;
+}
+
+/* Event legend */
+.event-legend {
+    margin-top: 20px;
+    padding: 14px;
+    background: #1a1a2e;
+    border: 1px solid #2a2a4a;
+    border-radius: 8px;
+}
+
+.legend-title {
+    font-size: 0.8rem;
+    color: #8892b0;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.legend-items {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legend-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.legend-date {
+    font-size: 0.75rem;
+    color: #8892b0;
+    min-width: 80px;
+}
+
+.legend-text {
+    font-size: 0.78rem;
+    color: #ccd6f6;
+}
+
+.legend-more {
+    font-size: 0.75rem;
+    color: #495670;
+    margin-top: 4px;
+}
