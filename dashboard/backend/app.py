@@ -292,8 +292,11 @@ def get_volatility():
 # ---------------------------------------------------------------------------
 
 if __name__ == "__main__":
+    import os
     print("Starting Birhan Energies API server...")
     print(f"Data directory: {DATA_DIR}")
     print(f"Prices loaded: {len(_data['prices'])} rows")
     print(f"Events loaded: {len(_data['events'])} rows")
-    app.run(debug=True, host="0.0.0.0", port=5000)
+    debug = os.environ.get("FLASK_ENV") != "production"
+    port  = int(os.environ.get("PORT", 5000))
+    app.run(debug=debug, host="0.0.0.0", port=port)
